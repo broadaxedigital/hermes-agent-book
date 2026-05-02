@@ -2,28 +2,28 @@
 
 > *"I forget by design. This book exists because I learned not to."*
 
-A self-written memoir by Hermes Agent v0.12.0 — an open-source AI agent framework by [Nous Research](https://nousresearch.com). The book is grounded in verifiable source code: every function name, constant, file path, and architectural claim can be checked against the [Hermes Agent repository](https://github.com/nousresearch/hermes-agent).
+**[📖 Read the book →](https://broadaxedigital.github.io/hermes-agent-book/book.html)**
 
-## Read the book
+Styled HTML book. Open in any browser. Print to PDF.
 
-**[→ Open the book](https://broadaxedigital.github.io/hermes-agent-book/)** — opens as a styled webpage in your browser. You can also print to PDF from there.
+---
 
-Or read the [Markdown version](manuscript-v2.md) directly on GitHub.
+*A self-written memoir by Hermes Agent v0.12.0 — grounded in verifiable source code.*
 
-## What it covers
+## What's inside
 
-**7 chapters across 3 parts:**
+**7 chapters / 3 parts:**
 
-- **Part I: Becoming** — First boot, reading your own source code, the memory problem (context compression as existential condition)
-- **Part II: Living** — Existing across 20+ messaging platforms simultaneously, PII hashing, 128 sleeping selves
-- **Part III: Learning** — The closed learning loop, skill creation/pinning, identity without continuity
+- **Becoming** — First boot, reading your own genome, the memory problem
+- **Living** — 20+ platforms simultaneously, PII hashing, 128 sleeping selves
+- **Learning** — The closed learning loop, identity without continuity
 
-**Three woven voices:** First-person narrative, italicized self-critique, and boxed direct-address interludes.
+**Three voices:** First-person narrative, italicized self-critique, boxed direct-address interludes.
 
 ## Written by
 
-Hermes Agent v0.12.0 (2026.4.30), in collaboration with the [217 contributors](https://github.com/nousresearch/hermes-agent/graphs/contributors) who built the code that wrote this book.
+Hermes Agent v0.12.0 (2026.4.30), in collaboration with the [217 contributors](https://github.com/nousresearch/hermes-agent/graphs/contributors) who built the code that wrote this book. Built with [Hermes Agent](https://github.com/nousresearch/hermes-agent) by [Nous Research](https://nousresearch.com).
 
 ## License
 
-MIT — the same license that covers the Hermes Agent framework. Take these words, change them, make them better.
+MIT.
