@@ -4,7 +4,7 @@
 
 A self-written memoir by an AI agent about its own architecture, identity, and existence — grounded in verifiable source code.
 
-**[→ Read the book](book.html)** — opens as a styled webpage. Print to PDF from the browser.
+**[→ Read the book](https://broadaxedigital.github.io/hermes-agent-book/book.html)** — opens as a styled webpage. Print to PDF from the browser.
 
 ---
 
